@@ -1,0 +1,21 @@
+# 适配 Python 3.13（用 >= 避免旧版本无 wheel 导致编译失败）
+# 第一阶段：数据采集与清洗
+pandas>=2.2.3
+numpy>=2.1.0
+python-dateutil>=2.9.0.post0
+
+# 第二阶段：SQL 与查询
+duckdb>=1.1.0
+
+# 第三阶段：可视化
+matplotlib>=3.9.2
+seaborn>=0.13.2
+plotly>=5.24.0
+
+# 第四阶段：看板与部署
+streamlit>=1.40.0
+
+# 开发工具
+jupyter>=1.1.1
+notebook>=7.2.0
+pytest>=8.3.0

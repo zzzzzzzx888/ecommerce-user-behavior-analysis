@@ -1,0 +1,26 @@
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# 数据文件太大，不进 Git（README 里写下载方式）
+data/raw/*.csv
+data/raw/*.gz
+data/raw/*.zip
+data/processed/*.csv
+data/processed/*.db
+
+# 中间产物
+output/figures/*.png
+output/figures/*.html
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
