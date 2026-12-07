@@ -46,9 +46,7 @@
 
 - **方式 A（最简单）**：右键点击任务栏的 Windows 开始按钮 → 选"终端"或"PowerShell"
 - **方式 B**：按 `Win + R`，输入 `powershell`，回车
-- **方式 C**：开始菜单搜索框输入 `git bash`，回车（你的机器装了 Git，但快捷方式可能藏在 "Git" 文件夹下，所以前两种方式更省事）
-
-后面所有命令在 PowerShell / Git Bash 里都能跑，复制粘贴时注意：PowerShell 里路径用 `E:/ecommerce-user-behavior-analysis`（正斜杠）或 `E:\ecommerce-user-behavior-analysis` 都行。
+- **方式 C**：开始菜单搜索框输入 `git bash`，回车（你的机器装了 Git，但快捷方式可能藏在 "Git" 文件夹（正斜杠）或 `E:\ecommerce-user-behavior-analysis` 都行。
 
 ### 2.1 进入项目目录
 
